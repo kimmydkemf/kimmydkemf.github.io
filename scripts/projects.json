@@ -55,6 +55,16 @@
       "commitEnd": "2026.10",
       "status": "active",
       "title": "Personal Archive"
+    },
+    "onebyte-studio-kit": {
+      "sha": "012e880eac0a2aa19f620d425ce355690d98f9be",
+      "portfolioSha": "",
+      "start": "2026.12",
+      "end": "",
+      "commitStart": "2026.12",
+      "commitEnd": "2026.12",
+      "status": null,
+      "title": "onebyte-studio-kit"
     }
   }
 }
