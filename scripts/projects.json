@@ -65,6 +65,16 @@
       "commitEnd": "2026.12",
       "status": null,
       "title": "onebyte-studio-kit"
+    },
+    "x-autopilot": {
+      "sha": "79eccaf63d7e14f088a7151d968792d31b4d45aa",
+      "portfolioSha": "",
+      "start": "2026.12",
+      "end": "",
+      "commitStart": "2026.12",
+      "commitEnd": "2026.12",
+      "status": null,
+      "title": "x-autopilot"
     }
   }
 }
