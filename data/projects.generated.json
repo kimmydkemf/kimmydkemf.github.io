@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:44:32+09:00",
+  "generatedAt": "2026-12-26T07:18:06+09:00",
   "projects": [
     {
       "slug": "onebyte-studio-kit",
@@ -41,6 +41,47 @@
       "syncStatus": "ok",
       "lastSynced": "2026-12-06",
       "readmeSha": "012e880eac0a2aa19f620d425ce355690d98f9be",
+      "portfolioSha": ""
+    },
+    {
+      "slug": "x-autopilot",
+      "repo": "x-autopilot",
+      "source": "github",
+      "title": "x-autopilot",
+      "subtitle": "X 채널 조사·검수·측정 팀 (비공개)",
+      "summary": "@1bit_hodler의 조사·검사·측정 팀입니다. 글은 오너가 직접 쓰고 직접 올립니다. 팀은 소재를 찾고, 사실을 확인하고, 숫자를 적습니다.",
+      "status": null,
+      "started": "2026.12",
+      "ended": "",
+      "ongoing": true,
+      "featured": false,
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/kimmydkemf/x-autopilot",
+      "category": [],
+      "role": [],
+      "tech": [
+        "Python"
+      ],
+      "highlights": [],
+      "highlightsTitle": null,
+      "team": [],
+      "myRole": "",
+      "unusedReason": "",
+      "pauseReason": "",
+      "replacedBy": null,
+      "coverImage": "",
+      "videos": [],
+      "awards": [],
+      "language": "Python",
+      "tagClass": "dev",
+      "indexable": true,
+      "screenshotRefresh": false,
+      "screenshotEnabled": true,
+      "hasPortfolioYml": false,
+      "periodFallback": "2026.12",
+      "syncStatus": "ok",
+      "lastSynced": "2026-12-25",
+      "readmeSha": "79eccaf63d7e14f088a7151d968792d31b4d45aa",
       "portfolioSha": ""
     },
     {
